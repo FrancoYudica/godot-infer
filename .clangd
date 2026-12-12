@@ -1,5 +1,5 @@
 CompileFlags:
-  CompilationDatabase: build/windows-msvc-debug
+  CompilationDatabase: build/windows-msvc-debug-tests
 
 InlayHints:
   Designators: true
