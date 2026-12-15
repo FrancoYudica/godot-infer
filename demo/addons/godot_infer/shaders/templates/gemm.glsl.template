@@ -1,8 +1,5 @@
 #version 450
 
-// Y = alpha * A x B^T + beta * C (ONNX Gemm, transB = 1). Every name below other than the locals
-// declared in main() comes from the symbols in stages/compile/codegen/ops/gemm.cpp: codegen emits
-// the buffers, push constants, attribute constants and workgroup size here.
 // @@DECLARATIONS@@
 
 void main() {
